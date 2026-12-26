@@ -52,7 +52,12 @@
         "moduleId": 7754766
       }
     ],
-    "cloudMock": {}
+    "cloudMock": {
+      "enable": false,
+      "security": "free",
+      "tokenKey": "apifoxToken",
+      "isCreatedAutomaticallyByDefaultConfigFromAdmin": true
+    }
   },
   "apiCollection": [
     {
